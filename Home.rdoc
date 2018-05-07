@@ -1,6 +1,7 @@
 Welcome to the level_service wiki!
 
 POST /purchase  - Registra uma nova compra
+
 head {
     token (string),
     storeid (string),
