@@ -20,6 +20,7 @@ return (
     
 
 GET /credit   - Retorna a quantidade de créditos que o usuário tem 
+
 head {
     token (string),
     storeid (string),
