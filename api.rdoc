@@ -1,4 +1,4 @@
-POST /store - cria loja
+=== POST /store - cria loja
 
 head {
     username (string),
@@ -14,7 +14,7 @@ return (
 
 
 
-GET /login - retorna token da loja
+=== GET /login - retorna token da loja
 head {
     username (string),
     password (string)
@@ -28,7 +28,7 @@ return (
     string
 )
 
-PUT /level - atualiza levels de uma loja
+=== PUT /level - atualiza levels de uma loja
 head {
     token (string),
     levels: [ { nextLevel (double), percent (double) } ]
@@ -40,7 +40,7 @@ return (
 )
 
 
-GET /percent  - Diz qual deve ser a porcentagem de volta
+=== GET /percent  - Diz qual deve ser a porcentagem de volta
 
 head {
     token (string),
