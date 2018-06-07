@@ -35,7 +35,7 @@ return (
     string
 )
 ```
-=== PUT /level - atualiza levels de uma loja
+=== PUT /levels - atualiza levels de uma loja
 ```
 head {
     token (string),
