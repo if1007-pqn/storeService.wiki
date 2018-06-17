@@ -50,25 +50,21 @@ return (
 )
 ```
 
-=== GET /percent  - Diz qual deve ser a porcentagem de volta
+=== GET /levels  - Diz os levels da loja
 ```
 head {
     token (string),
-    cellphone (string),
-    value (double),
-    discount (double)
 }
 ```
 ```
 return (
     200,
-    401, //invalid format (cellphone, value, discount)
     401, //expired/invalid token
     500
 )
 ```
 ```
 200 - (
-    double
+    [{porcent, nextLevel}]
 )
 ```
