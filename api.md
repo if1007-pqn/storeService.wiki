@@ -50,10 +50,11 @@ return (
 )
 ```
 
-=== GET /levels  - Diz os levels da loja
+=== GET /purchaseinfo  - Diz a porcentagem de volta atual e a expiração
 ```
 head {
     token (string),
+    amount (double)
 }
 ```
 ```
@@ -65,6 +66,6 @@ return (
 ```
 ```
 200 - (
-    [{porcent, nextLevel}]
+    {porcent, expiration}
 )
 ```
